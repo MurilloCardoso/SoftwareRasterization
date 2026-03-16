@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="SoftwarRasterizar/SoftwarRasterizar.vcxproj" Id="77352f09-1dee-436e-9527-093896f52bc0" />
+</Solution>

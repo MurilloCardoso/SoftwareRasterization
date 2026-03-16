@@ -1,0 +1,14 @@
+﻿  SoftwarRasterizar.cpp
+C:\Users\creep\source\repos\SoftwarRasterizar\SoftwarRasterizar\FrameBuffer.h(33,20): warning C4244: 'inicializando': conversão de 'float' para 'int', possível perda de dados
+  (compilando o arquivo fonte 'SoftwarRasterizar.cpp')
+  
+C:\Users\creep\source\repos\SoftwarRasterizar\SoftwarRasterizar\FrameBuffer.h(34,24): warning C4244: 'inicializando': conversão de 'float' para 'int', possível perda de dados
+  (compilando o arquivo fonte 'SoftwarRasterizar.cpp')
+  
+C:\Users\creep\source\repos\SoftwarRasterizar\SoftwarRasterizar\FrameBuffer.h(41,16): warning C4244: 'inicializando': conversão de 'float' para 'int', possível perda de dados
+  (compilando o arquivo fonte 'SoftwarRasterizar.cpp')
+  
+C:\Users\creep\source\repos\SoftwarRasterizar\SoftwarRasterizar\FrameBuffer.h(42,16): warning C4244: 'inicializando': conversão de 'float' para 'int', possível perda de dados
+  (compilando o arquivo fonte 'SoftwarRasterizar.cpp')
+  
+  SoftwarRasterizar.vcxproj -> C:\Users\creep\source\repos\SoftwarRasterizar\x64\Debug\SoftwarRasterizar.exe
